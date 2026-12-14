@@ -36,8 +36,64 @@ class MyApp extends StatelessWidget {
                   color:Colors.teal[100],
                   letterSpacing:1.5,
                   fontWeight:FontWeight.bold,
-                )
-              )
+                ),
+
+              ),
+              Container(
+                margin:EdgeInsets.symmetric(vertical:10.0,horizontal:15.0),
+                padding:EdgeInsets.all(10.0),
+                color:Colors.white,
+                child: Row(
+                  children:<Widget>[
+                    Icon(
+                      Icons.call,
+                      color:Colors.teal,
+                    ),
+                    SizedBox(
+                      width:10.0,
+                    ),
+                    Text(
+                        '+ 619567832',
+                        style:TextStyle(
+                          color:Colors.teal[900],
+                          fontFamily:'SourceSan3',
+                          fontSize:20.0,
+                        ),
+                      
+                      ),
+
+                  ]
+                ),
+                
+                ),
+                Container(
+                  margin:EdgeInsets.symmetric(vertical:10.0,horizontal:15.0),
+                  padding:EdgeInsets.all(10.0),
+                  color:Colors.white,
+                  child:Row(
+                    children: <Widget>[
+                      Icon(
+                        Icons.email,
+                        color:Colors.teal,
+
+
+                      ),
+                      SizedBox(
+                        width:10.0,
+                      ),
+                      Text(
+                        'Thomas@gmail.com',
+                        style:TextStyle(
+                          color:Colors.teal[900],
+                          fontFamily:'SourceSan3',
+                          fontSize:20.0,
+                        ),
+                      ),
+
+                    ]
+                  ),
+                ),
+              
             ],
 
           ),
