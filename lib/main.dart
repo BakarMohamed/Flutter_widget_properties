@@ -22,10 +22,21 @@ class MyApp extends StatelessWidget {
               Text(
                 'Thomas Jefferson',
                 style:TextStyle(
+                  fontFamily: 'Pacifico',
                   fontSize:30.0,
                   color:Colors.white,
                   fontWeight:FontWeight.bold,
                 ),
+              ),
+              Text(
+                'Flutter Developer',
+                style:TextStyle(
+                  fontFamily:'SourceSans3',
+                  fontSize:20.0,
+                  color:Colors.teal[100],
+                  letterSpacing:1.5,
+                  fontWeight:FontWeight.bold,
+                )
               )
             ],
 
