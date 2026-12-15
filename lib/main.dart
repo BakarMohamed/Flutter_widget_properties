@@ -14,13 +14,14 @@ class MyApp extends StatelessWidget {
         backgroundColor:Colors.teal,
         body:SafeArea(
           child: Column(
+            mainAxisAlignment:MainAxisAlignment.center,
             children: [
               CircleAvatar(
                 radius:50.0,
-                backgroundImage:AssetImage('images/Jeff.jpg'),
+                backgroundImage:AssetImage('images/Bakar.png'),
               ),
               Text(
-                'Thomas Jefferson',
+                'Abukar Mohamed Hussein',
                 style:TextStyle(
                   fontFamily: 'Pacifico',
                   fontSize:30.0,
@@ -28,6 +29,7 @@ class MyApp extends StatelessWidget {
                   fontWeight:FontWeight.bold,
                 ),
               ),
+            
               Text(
                 'Flutter Developer',
                 style:TextStyle(
@@ -39,70 +41,95 @@ class MyApp extends StatelessWidget {
                 ),
 
               ),
-              Container(
+
+              SizedBox(
+                height:20.0,
+                width:250.0,
+                child:Divider(
+                  color:Colors.white,
+                )
+              ),
+              Card(
                 margin:EdgeInsets.symmetric(vertical:10.0,horizontal:15.0),
-                padding:EdgeInsets.all(10.0),
-                color:Colors.white,
-                child: Row(
-                  children:<Widget>[
-                    Icon(
-                      Icons.call,
-                      color:Colors.teal,
-                    ),
-                    SizedBox(
-                      width:10.0,
-                    ),
-                    Text(
+                child:ListTile(
+                  leading:Icon(Icons.phone,
+
+                    color:Colors.teal,
+                  ),
+                   title: Text(
                         '+ 619567832',
                         style:TextStyle(
                           color:Colors.teal[900],
                           fontFamily:'SourceSan3',
                           fontSize:20.0,
                         ),
-                      
-                      ),
+                    ),
 
-                  ]
-                ),
+                  ),
+                  
+                
+                
+                   
+                      
+                      
+
+                  
+                
                 
                 ),
-                Container(
+                Card(
                   margin:EdgeInsets.symmetric(vertical:10.0,horizontal:15.0),
-                  padding:EdgeInsets.all(10.0),
-                  color:Colors.white,
-                  child:Row(
-                    children: <Widget>[
-                      Icon(
-                        Icons.email,
-                        color:Colors.teal,
-
-
-                      ),
-                      SizedBox(
-                        width:10.0,
-                      ),
-                      Text(
-                        'Thomas@gmail.com',
+                 child:ListTile(
+                  leading:Icon(
+                    Icons.email,
+                    color:Colors.teal,
+                  ),
+                  title:Text(
+                        'bebojerk@gmail.com',
                         style:TextStyle(
                           color:Colors.teal[900],
                           fontFamily:'SourceSan3',
                           fontSize:20.0,
                         ),
                       ),
+                 ),
+                 
 
-                    ]
-                  ),
-                ),
-              
+
+                      ),
+                    
+                   
             ],
-
-          ),
+                    
+                  
+                
               
             
 
-          ),
-        ),
-      );
+          
+              
+            
+
+          
+        
+      ),
+      ),
+
+    ),
+    );
     
   }
+
+
+  
+
+
+
 }
+
+
+ // child:Row(
+                  //   children: <Widget>[
+                  //     Icon(
+                  //       Icons.email,
+                  //       color:Colors.teal,
